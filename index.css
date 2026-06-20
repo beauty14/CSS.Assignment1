@@ -1,0 +1,36 @@
+h1{
+    color: red;
+}
+h2{
+    color:green;
+}
+h1{
+    color: red;
+}
+ul{
+    color: brown;
+    
+    letter-spacing:5px;
+}
+h3{
+    font-weight:lighter;
+
+    color:brown;
+}
+.highlight {
+            background: yellow;
+            font-weight: bold;
+
+}
+.para{
+    color:brown;
+    font-size: 10px;
+}
+.italic{
+    color: brown;
+    font-style: italic;
+     font-size: 15px;
+}
+a{
+    color: brown;
+}
